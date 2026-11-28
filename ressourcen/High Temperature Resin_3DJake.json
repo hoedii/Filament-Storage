@@ -1,0 +1,35 @@
+{
+  "name": "High-Temperature Resin Transparent Black",
+  "price": "49.50",
+  "product_url": "https://www.3djake.com/3djake/high-temperature-resin-transparent-black?sai=19100",
+  "technical_data": {
+    "UV Wavelength": "365–405 nm",
+    "Elongation at Break": "k.A.",
+    "Density": "k.A.",
+    "Molding Shrinkage": "k.A.",
+    "Viscosity": "k.A.",
+    "Flexural Strength": "k.A.",
+    "Hardness": "k.A.",
+    "Flexural Modulus": "5500 MPa (E-Modulus)",
+    "Tensile Strength": "92 MPa",
+    "Heat Deflection Temperature": "180 °C",
+    "Bottom Exposure Time": "k.A.",
+    "Normal Exposure Time": "k.A.",
+    "Resin Wash": "Alcohol (IPA)",
+    "Shelf Life": "k.A.",
+    "Properties": [
+      "- Unrivalled temperature resistance (up to 180 °C)",
+      "- Superior strength and durability",
+      "- High precision and high modulus",
+      "- Fast printing speed",
+      "- Low odor"
+    ]
+  },
+  "ratings": {
+    "impactStrength": 4,
+    "stiffness": 9,
+    "budgetFriendly": 4,
+    "heatResistance": 9,
+    "printability": 8
+  }
+}
